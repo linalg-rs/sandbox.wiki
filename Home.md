@@ -5,3 +5,7 @@ algebra routines in Rust. The vision is that the sandbox will guide the developm
 Rust native linear algebra library for dense and sparse operations.
 
 In this wiki we collect useful information as we develop the sandbox into a library.
+
+## Contents
+
+[Sparse Traits](https://github.com/linalg-rs/sandbox/wiki/Sparse-Traits): Information about the sparse interfaces.

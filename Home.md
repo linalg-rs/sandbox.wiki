@@ -9,3 +9,11 @@ In this wiki we collect useful information as we develop the sandbox into a libr
 ## Contents
 
 [Sparse Traits](https://github.com/linalg-rs/sandbox/wiki/Sparse-Traits): Information about the sparse interfaces.
+
+
+# Some background reading
+
+- [Lecture notes with basic introduction to sparse matrices](https://tbetcke.github.io/hpc_lecture_notes/intro.html)
+- [PETSc User Guide](https://petsc.org/release/docs/manual/)
+- [Design principles of the libflame library](https://ieeexplore.ieee.org/document/5337645)
+
